@@ -1,5 +1,9 @@
 # 5by5.ca refresh (WordPress theme)
 
+**Live demo:** https://forward-dimgray-jackal-83.hostingersite.com (noindex)
+
+**Result:** the live 5by5.ca (WordPress + Elementor) scores 25 on mobile PageSpeed. This theme scores 98 to 100 on every page, with accessibility and best practices at 100.
+
 Concept UI refresh of https://5by5.ca as a hand-coded classic WordPress theme. Real 5by5 content, logo, photos and brand colours; no page builder, no jQuery, no plugins.
 
 - `theme/5by5-refresh/` - the theme (PHP templates, `assets/css`, `assets/js`, self-hosted fonts, WebP images).
